@@ -1,0 +1,221 @@
+{
+  "schema": "m2mm_annotated_source_archive_v1",
+  "production_configuration": {
+    "p": 4,
+    "G": 1,
+    "m": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "n": "m-1"
+  },
+  "original_archive": {
+    "filename": "ReMoField_Final_Code.zip",
+    "sha256": "e9736b7dd554f5524631f4f88b141b82983f5980c7838f70d17a9d0192841064"
+  },
+  "notes": "Current SHA-256 digests refer to the shipped files. Original archived Python SHA-256 digests are recorded separately. This manifest omits its own digest.",
+  "files": [
+    {
+      "file": ".gitignore",
+      "sha256": "a011eddc907d564efecad3bc36ed6bdb8c31666c14a11d7d2c4e655fb10e5cbe",
+      "bytes": 119,
+      "status": "unchanged_release_file"
+    },
+    {
+      "file": "README.md",
+      "sha256": "454763c595f2588e6bab0186036bb21eb9187f710b07b62741d192e88d26641d",
+      "bytes": 13427,
+      "status": "expanded_documentation"
+    },
+    {
+      "file": "analysis/figure4c_fixed_radius.py",
+      "sha256": "80e23be2ddca07f912f826be1dde2d442f34fc7f2b267e364a746ce74baa7f4c",
+      "bytes": 3599,
+      "status": "annotated_release_helper",
+      "original_archive_sha256": "3f6693d912342a40919d1faf4f2e680b05ef2b42102e081e2835acf83fa6d534",
+      "original_archive_bytes": 2753
+    },
+    {
+      "file": "code/_broad.py",
+      "sha256": "579741d39545db28372d3824e41861b9177d6c350a1a96af8a83619a4d40131c",
+      "bytes": 3134,
+      "status": "annotated_production_source",
+      "original_archive_sha256": "fb00800d1cbc6e6dfa595877a57a65fa8c02ce967c635a799843725bc120316b",
+      "original_archive_bytes": 2422
+    },
+    {
+      "file": "code/_fourier.py",
+      "sha256": "1ace2996dcd0d947cb5ceaaf8fe66dbadf5d63edd0c934a6dd497d1a3473d1bf",
+      "bytes": 2752,
+      "status": "annotated_production_source",
+      "original_archive_sha256": "9d70263b059b76f16ca39be56badf1bd81c301ca5275d6d9dc74823874cd34a7",
+      "original_archive_bytes": 1909
+    },
+    {
+      "file": "code/_height.py",
+      "sha256": "3bdf62c1bf072b87102bba418e61132114cd243720c95de2219dc8887391674b",
+      "bytes": 2592,
+      "status": "annotated_production_source",
+      "original_archive_sha256": "6f15293569a56bacfb9b12b10c9621c1790c5a1a223da21c065ac131c61b7ddc",
+      "original_archive_bytes": 2208
+    },
+    {
+      "file": "code/_kernel.py",
+      "sha256": "ccababa86ac476419a67f3724addfb3f8fedff147cdd5d30eaac9f00b9c95eab",
+      "bytes": 11598,
+      "status": "annotated_production_source",
+      "original_archive_sha256": "acc40bc7811930c82fc9e23b15c3e8bc229f1d8da09997acd8aeef248491cd8b",
+      "original_archive_bytes": 9353
+    },
+    {
+      "file": "code/_local.py",
+      "sha256": "117412769698e446e6df2ce33fee696eee931ca002d3123adc9fbb2fd2ae5040",
+      "bytes": 9734,
+      "status": "annotated_production_source",
+      "original_archive_sha256": "e322f332ac71831f607e14eb123a00a27c4c10d5ac889e83658bdcd01e6054a6",
+      "original_archive_bytes": 8162
+    },
+    {
+      "file": "code/_snapshot.py",
+      "sha256": "97bdbb84285d2f33b0b3758ff64a17548bc232de0ae78c9b959494ed9c7862d9",
+      "bytes": 15801,
+      "status": "annotated_production_source",
+      "original_archive_sha256": "188aaf6fa600cc7932999d5803114556ec77bb5662d14db1f755c51b166aac8d",
+      "original_archive_bytes": 13119
+    },
+    {
+      "file": "code/collect.py",
+      "sha256": "0e2020f9b863d697abf267c75983e7a154b0b7dc47c23838622bc69a4ec77bc3",
+      "bytes": 12640,
+      "status": "annotated_production_source",
+      "original_archive_sha256": "34e791b6f666229e679c0aff7c84b3fc412953de4af1d03cf0e2f6fdeb5453bc",
+      "original_archive_bytes": 11560
+    },
+    {
+      "file": "code/common.py",
+      "sha256": "6c860050f3618d9f2a7a5d56c97da53aba2438d0e4f2bb15d81049df8f35a087",
+      "bytes": 4559,
+      "status": "annotated_production_source",
+      "original_archive_sha256": "8784890f2f966a54ac432f7cf46381ac979985b6f56e0806d65af1d18a10d627",
+      "original_archive_bytes": 3069
+    },
+    {
+      "file": "code/geometry.py",
+      "sha256": "f40a6adafb94dbf40d55f40b722af8c8a89d0153714f51d03e061aef3e390cfe",
+      "bytes": 6719,
+      "status": "annotated_production_source",
+      "original_archive_sha256": "74e8d50e11d92a84888cde3b6cb2be6ea353ffea6a7ebbb732a8786441634240",
+      "original_archive_bytes": 4420
+    },
+    {
+      "file": "code/iodine.py",
+      "sha256": "ca6a4f8623387c16139180bd5f56702d7d8703492689b48df6a7bdf73c0e1e9e",
+      "bytes": 4591,
+      "status": "annotated_production_source",
+      "original_archive_sha256": "70bd501f00647e48f562f060cf7985867c3b3b0251322f0eb5f327107ea1084b",
+      "original_archive_bytes": 3520
+    },
+    {
+      "file": "code/model.py",
+      "sha256": "ab86dca77471c7c9d6c666890820c6318c8d52b6e2255d66ed0b73e7024418c4",
+      "bytes": 6404,
+      "status": "annotated_production_source",
+      "original_archive_sha256": "14642a67099ae672c6aa9bad84a61a949989353b6d3dd37b6821e6606ad920b0",
+      "original_archive_bytes": 4064
+    },
+    {
+      "file": "code/observables.py",
+      "sha256": "c18591e1b302e7d4310d3e6c398f938d02ff405e2de34134ccdc8af474359235",
+      "bytes": 7888,
+      "status": "annotated_production_source",
+      "original_archive_sha256": "7199f2b2fcdef4552b254b7faf134123dbf46ee3b52844aba83c11bdbdd0e8fc",
+      "original_archive_bytes": 6013
+    },
+    {
+      "file": "code/package.py",
+      "sha256": "b9aae919b011c2450632a75a35ce35b2fac5acb6d4c5f1b75fed7fc94c60d2a0",
+      "bytes": 3413,
+      "status": "annotated_production_source",
+      "original_archive_sha256": "4027d9833ac2ccf765879db58fd68d6d26ee28fdba1f2b8dc103fd1da841997c",
+      "original_archive_bytes": 2982
+    },
+    {
+      "file": "code/plots.py",
+      "sha256": "2b058fcf98a4a2ae998cbd441e400f93bef26f7fdb63a2d3f6f22fdff0ea8ff1",
+      "bytes": 15813,
+      "status": "annotated_production_source",
+      "original_archive_sha256": "6c52fd17868e469c32e9037c8ceec88a79fc219d46ed6925aae6096a3a6116d7",
+      "original_archive_bytes": 14217
+    },
+    {
+      "file": "code/run.py",
+      "sha256": "c8ca096e7421a40ed3fe90e47fa7b8f6ff2f75e9a76c287cf20a39f7b70138cd",
+      "bytes": 7478,
+      "status": "annotated_production_source",
+      "original_archive_sha256": "1b65fc87942a1d28cd2a226efec07505a7c213484530a6f0a1cd541d94b2109e",
+      "original_archive_bytes": 5357
+    },
+    {
+      "file": "code/validate.py",
+      "sha256": "20a3445a79330b74d875c1ccaf2680ed752236eb301b3d192bf51d3228d2e1a3",
+      "bytes": 6449,
+      "status": "annotated_production_source",
+      "original_archive_sha256": "12e3fd7a38701e3711d3d20231c397215f019b09c9392a165a9103fdb5da82af",
+      "original_archive_bytes": 5188
+    },
+    {
+      "file": "inputs/reference/AA_GS.cif",
+      "sha256": "2f0d4dac2aba9337596074cbfe95abb55e96f85f9f7339d46654a9e66c56411a",
+      "bytes": 1949,
+      "status": "unchanged_production_file"
+    },
+    {
+      "file": "inputs/reference/stacking_anchors.csv",
+      "sha256": "85322f8eb2ee3eca3be0d2a8df6257f70f42db58735e977680ecc2a585254970",
+      "bytes": 321,
+      "status": "unchanged_production_file"
+    },
+    {
+      "file": "model/config.json",
+      "sha256": "2decf9f8b2f11fc773b3a0b4cdf0a3f58a706db3b91ba2af1292fcb92afd3b3d",
+      "bytes": 837,
+      "status": "unchanged_production_file"
+    },
+    {
+      "file": "model/gs_kernel.json",
+      "sha256": "694af122656318fa08b3127c157f2b346334407582595af289f52ddb1c860207",
+      "bytes": 2136,
+      "status": "unchanged_production_file"
+    },
+    {
+      "file": "model/iodine_internal.json",
+      "sha256": "25b200c88dcc465d5c747005c50147cc1d0b3f12acfd4e457e5ab000ced009b9",
+      "bytes": 93893,
+      "status": "unchanged_production_file"
+    },
+    {
+      "file": "model/xy_residual.json",
+      "sha256": "057dbfc413e3859f707e0fa1099975ada057431b77646a6e2654c2fe7e1b956f",
+      "bytes": 34093,
+      "status": "unchanged_production_file"
+    },
+    {
+      "file": "requirements.txt",
+      "sha256": "a31965adcc6661f034036f32e6c38c3935e43821e371f1ff4d7f274f8845308d",
+      "bytes": 55,
+      "status": "unchanged_release_file"
+    }
+  ],
+  "software_name": "M2MM"
+}
